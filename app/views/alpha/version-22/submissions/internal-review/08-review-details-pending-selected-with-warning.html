@@ -131,7 +131,7 @@ Manage incoming international healthcare claims - NHSBSA
                         <ul class="nhsuk-task-list">
                             <li class="nhsuk-task-list__item">
                                 <div class="nhsuk-task-list__name-and-hint">
-                                    Add invoices
+                                    Add or remove invoices
                                 </div>
                                 <div class="nhsuk-task-list__status nhsuk-task-list__status--completed" id="">
                                     Completed
@@ -198,6 +198,30 @@ Manage incoming international healthcare claims - NHSBSA
 
                 <div class="nhsuk-grid-row">
                     <div class="nhsuk-grid-column-full">
+                        <ul class="nhsuk-grid-row nhsuk-card-group nhsuk-u-margin-bottom-5">
+                            <li class="nhsuk-grid-column-one-third nhsuk-card-group__item">
+                                <div class="nhsuk-card nhsuk-u-margin-bottom-0">
+                                    <div class="nhsuk-card__content">
+                                        <p class="nhsuk-heading-l nhsuk-u-margin-bottom-1">
+                                            2
+                                            <span class="nhsuk-u-visually-hidden">Total number of invoices</span>
+                                        </p>Total number of invoices
+
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nhsuk-grid-column-one-third nhsuk-card-group__item">
+                                <div class="nhsuk-card nhsuk-u-margin-bottom-0">
+                                    <div class="nhsuk-card__content">
+                                        <p class="nhsuk-heading-l nhsuk-u-margin-bottom-1">
+                                            21
+                                            <span class="nhsuk-u-visually-hidden">Total requested months</span>
+                                        </p>Total requested months
+
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
                         <p class="nhsuk-body">Open the internal review to begin working on it.
                         </p>
                         <p class="nhsuk-body nhsuk-u-margin-bottom-0">A summary will appear here once the system has
@@ -214,7 +238,7 @@ Manage incoming international healthcare claims - NHSBSA
                     <div class="nhsuk-grid-column-one-half">
                         <h2 class="nhsuk-heading-l">Invoices</h2>
                     </div>
-              
+
                 </div>
                 <div class="nhsuk-grid-row">
                     <div class="nhsuk-grid-column-full">
@@ -485,8 +509,17 @@ Manage incoming international healthcare claims - NHSBSA
                                                                     data-nhsuk-radios-init="">
                                                                     <div class="nhsuk-radios__item">
                                                                         <input class="nhsuk-radios__input"
+                                                                            id="sort-by-id" name="sort-entry"
+                                                                            type="radio" value="id" checked="checked">
+                                                                        <label class="nhsuk-label nhsuk-radios__label"
+                                                                            for="sort-by-entry">
+                                                                            Entry order
+                                                                        </label>
+                                                                    </div>
+                                                                    <div class="nhsuk-radios__item">
+                                                                        <input class="nhsuk-radios__input"
                                                                             id="sort-by-id" name="sort-by" type="radio"
-                                                                            value="id" checked="checked">
+                                                                            value="id">
                                                                         <label class="nhsuk-label nhsuk-radios__label"
                                                                             for="sort-by-id">
                                                                             Invoice ID
