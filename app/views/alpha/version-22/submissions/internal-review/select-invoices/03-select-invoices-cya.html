@@ -41,9 +41,9 @@ Manage incoming international healthcare claims - NHSBSA
 <!-- Start of title block -->
 <div class="nhsuk-grid-row">
     <div class="nhsuk-grid-column-one-half">
-        <span class="nhsuk-caption-l">Add invoices to internal review</span>
+        <span class="nhsuk-caption-l">Add invoices to the internal review</span>
         <h1 class="nhsuk-heading-xl">
-            Check selected invoices
+            Check selected invoices for internal review
         </h1>
     </div>
     <div class="nhsuk-grid-column-one-half">
@@ -185,8 +185,16 @@ Manage incoming international healthcare claims - NHSBSA
                                                 <div class="nhsuk-radios nhsuk-radios--small" data-module="nhsuk-radios"
                                                     data-nhsuk-radios-init="">
                                                     <div class="nhsuk-radios__item">
-                                                        <input class="nhsuk-radios__input" id="sort-by-id"
+                                                        <input class="nhsuk-radios__input" id="sort-by-entry"
                                                             name="sort-by" type="radio" value="id" checked="checked">
+                                                        <label class="nhsuk-label nhsuk-radios__label"
+                                                            for="sort-by-entry">
+                                                            Entry order
+                                                        </label>
+                                                    </div>
+                                                    <div class="nhsuk-radios__item">
+                                                        <input class="nhsuk-radios__input" id="sort-by-id"
+                                                            name="sort-by" type="radio" value="id">
                                                         <label class="nhsuk-label nhsuk-radios__label" for="sort-by-id">
                                                             Invoice ID
                                                         </label>
